@@ -388,3 +388,37 @@ footer {
     padding: 24px;
   }
 }
+/* TOMBOL WHATSAPP MELAYANG */
+
+.wa-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 12px 20px;
+  background: #25D366;
+  color: var(--white);
+  border-radius: 50px;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  transition: 0.3s;
+}
+
+.wa-float:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.25);
+}
+
+.wa-float svg {
+  width: 20px;
+  height: 20px;
+}
+
+.wa-float[hidden] {
+  display: none;
+}
