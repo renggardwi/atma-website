@@ -1,27 +1,42 @@
+/* =========================
+   ATMa - Booking via WhatsApp
+========================= */
 
-// =========================
-// ATMa - AKAR TEKNIK MANDIRI
-// Main JavaScript
-// =========================
+// Isi dengan nomor WhatsApp ATMa, format 62 tanpa "+" dan tanpa spasi.
+// Contoh: "6281234567890"
+const WA_NUMBER = "";
 
-// Menampilkan tahun otomatis pada footer
-const footer = document.querySelector("footer p");
-
-if (footer) {
-  footer.textContent = `© ${new Date().getFullYear()} ATMa — Akar Teknik Mandiri.`;
-}
-
-// Menandai navigasi yang sedang dipilih
-const navLinks = document.querySelectorAll(".nav-menu a");
-
-navLinks.forEach((link) => {
+// Klik "Pesan layanan" di kartu -> otomatis memilih layanan di formulir
+document.querySelectorAll("[data-layanan]").forEach((link) => {
   link.addEventListener("click", () => {
-    navLinks.forEach((item) => {
-      item.classList.remove("active");
-    });
-
-    link.classList.add("active");
+    document.getElementById("layanan-select").value = link.dataset.layanan;
   });
 });
 
-console.log("Website ATMa berhasil dimuat.");
+// Kirim formulir ke WhatsApp
+const form = document.getElementById("form-booking");
+
+form.addEventListener("submit", (event) => {
+  event.preventDefault();
+
+  if (!WA_NUMBER) {
+    alert("Mohon maaf, nomor WhatsApp ATMa belum tersedia. Silakan coba lagi nanti.");
+    return;
+  }
+
+  const data = new FormData(form);
+
+  const pesan = [
+    "Halo ATMa, saya ingin memesan layanan.",
+    "",
+    `Nama: ${data.get("nama")}`,
+    `Layanan: ${data.get("layanan")}`,
+    `Lokasi: ${data.get("lokasi")}`,
+    `Jadwal: ${data.get("jadwal") || "Fleksibel"}`,
+    "",
+    `Kebutuhan: ${data.get("pesan")}`,
+  ].join("\n");
+
+  const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(pesan)}`;
+  window.open(url, "_blank");
+});
