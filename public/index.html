@@ -1,20 +1,23 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="ATMa - Akar Teknik Mandiri. Solusi perbaikan, instalasi, dan perawatan untuk kebutuhan rumah dan bisnis.">
+  <meta name="description" content="ATMa - Akar Teknik Mandiri. Jasa perbaikan, instalasi, dan perawatan teknis untuk rumah dan bisnis di Yogyakarta.">
 
   <title>ATMa | Akar Teknik Mandiri</title>
 
+  <link rel="icon" href="logo.png">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
   <header>
     <nav class="navbar">
-      <a href="#" class="logo">ATMa<span>.</span></a>
+      <a href="#beranda" class="logo">
+        <img src="logo.png" alt="Logo ATMa">
+        <span class="logo-text">ATMa<span class="dot">.</span></span>
+      </a>
 
       <ul class="nav-menu">
         <li><a href="#beranda">Beranda</a></li>
@@ -26,41 +29,165 @@
   </header>
 
   <main>
+    <!-- HERO -->
     <section id="beranda" class="hero">
-      <p class="eyebrow">AKAR TEKNIK MANDIRI</p>
+      <p class="eyebrow">AKAR TEKNIK MANDIRI · YOGYAKARTA</p>
       <h1>We Fix.<br>You Focus.</h1>
       <p>
         Solusi praktis untuk kebutuhan perbaikan,
         instalasi, dan perawatan rumah maupun bisnis.
       </p>
-      <a href="#layanan" class="button">Jelajahi Layanan</a>
+      <div class="hero-actions">
+        <a href="#kontak" class="button">Pesan Layanan</a>
+        <a href="#layanan" class="button button-outline">Lihat Layanan</a>
+      </div>
     </section>
 
+    <!-- LAYANAN -->
     <section id="layanan" class="section">
       <p class="eyebrow">APA YANG KAMI KERJAKAN</p>
       <h2>Layanan ATMa</h2>
       <p>Berbagai kebutuhan teknis dalam satu layanan.</p>
+
+      <div class="services-grid">
+        <article class="service-card">
+          <span class="service-number">01</span>
+          <h3>Perbaikan Komputer &amp; Laptop</h3>
+          <p>Servis perangkat keras, instal ulang sistem, upgrade, dan perawatan rutin.</p>
+          <a href="#kontak" class="card-link" data-layanan="Perbaikan Komputer & Laptop">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">02</span>
+          <h3>Instalasi &amp; Perawatan CCTV</h3>
+          <p>Pemasangan kamera, pengaturan akses lewat ponsel, dan pengecekan berkala.</p>
+          <a href="#kontak" class="card-link" data-layanan="Instalasi & Perawatan CCTV">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">03</span>
+          <h3>Building Maintenance</h3>
+          <p>Perbaikan atap, dinding, plafon, pengecatan, dan perawatan bangunan.</p>
+          <a href="#kontak" class="card-link" data-layanan="Building Maintenance">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">04</span>
+          <h3>Pengadaan Perangkat &amp; Material</h3>
+          <p>Penyediaan perangkat IT, kelistrikan, dan material untuk kebutuhan proyek.</p>
+          <a href="#kontak" class="card-link" data-layanan="Pengadaan Perangkat & Material">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">05</span>
+          <h3>Instalasi Listrik &amp; Elektrikal</h3>
+          <p>Instalasi baru, penataan jalur kabel, perbaikan korsleting, dan panel listrik.</p>
+          <a href="#kontak" class="card-link" data-layanan="Instalasi Listrik & Elektrikal">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">06</span>
+          <h3>AC &amp; Pendingin Ruangan</h3>
+          <p>Cuci AC, isi freon, bongkar pasang, dan perbaikan unit pendingin.</p>
+          <a href="#kontak" class="card-link" data-layanan="AC & Pendingin Ruangan">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">07</span>
+          <h3>Plumbing &amp; Saluran Air</h3>
+          <p>Perbaikan pipa bocor, saluran mampet, pompa air, dan instalasi sanitasi.</p>
+          <a href="#kontak" class="card-link" data-layanan="Plumbing & Saluran Air">Pesan layanan →</a>
+        </article>
+
+        <article class="service-card">
+          <span class="service-number">08</span>
+          <h3>Pekerjaan Teknis Lainnya</h3>
+          <p>Punya kebutuhan teknis lain? Ceritakan, kami bantu carikan solusinya.</p>
+          <a href="#kontak" class="card-link" data-layanan="Pekerjaan Teknis Lainnya">Konsultasi →</a>
+        </article>
+      </div>
     </section>
 
+    <!-- TENTANG -->
     <section id="tentang" class="section">
       <p class="eyebrow">TENTANG KAMI</p>
       <h2>Reliable Practical Solutions.</h2>
       <p>
         ATMa hadir untuk membantu kebutuhan perbaikan,
         pemeliharaan, instalasi, dan pengadaan perangkat
-        secara praktis dan bertanggung jawab.
+        secara praktis dan bertanggung jawab di Yogyakarta dan sekitarnya.
       </p>
     </section>
 
+    <!-- KONTAK & BOOKING -->
     <section id="kontak" class="section">
       <p class="eyebrow">HUBUNGI KAMI</p>
       <h2>Ada yang perlu diperbaiki?</h2>
-      <p>Ceritakan kebutuhan Anda kepada tim ATMa.</p>
+      <p>Isi formulir di bawah, pesan Anda akan langsung terkirim ke WhatsApp tim ATMa.</p>
+
+      <div class="contact-grid">
+        <div class="contact-info">
+          <div class="contact-item">
+            <h4>AREA LAYANAN</h4>
+            <p>Yogyakarta dan sekitarnya</p>
+          </div>
+          <div class="contact-item">
+            <h4>WHATSAPP</h4>
+            <p>Segera tersedia</p>
+          </div>
+          <div class="contact-item">
+            <h4>CARA PEMESANAN</h4>
+            <p>Isi formulir → kirim via WhatsApp → tim kami menghubungi Anda</p>
+          </div>
+        </div>
+
+        <form id="form-booking" class="booking-form">
+          <div class="form-row">
+            <label>
+              Nama
+              <input type="text" name="nama" placeholder="Nama Anda" required>
+            </label>
+            <label>
+              Layanan
+              <select name="layanan" id="layanan-select" required>
+                <option value="">Pilih layanan</option>
+                <option>Perbaikan Komputer & Laptop</option>
+                <option>Instalasi & Perawatan CCTV</option>
+                <option>Building Maintenance</option>
+                <option>Pengadaan Perangkat & Material</option>
+                <option>Instalasi Listrik & Elektrikal</option>
+                <option>AC & Pendingin Ruangan</option>
+                <option>Plumbing & Saluran Air</option>
+                <option>Pekerjaan Teknis Lainnya</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-row">
+            <label>
+              Lokasi
+              <input type="text" name="lokasi" placeholder="Contoh: Sleman, dekat UGM" required>
+            </label>
+            <label>
+              Jadwal yang diinginkan
+              <input type="date" name="jadwal">
+            </label>
+          </div>
+
+          <label>
+            Ceritakan kebutuhan Anda
+            <textarea name="pesan" placeholder="Contoh: AC di kamar tidak dingin sejak kemarin" required></textarea>
+          </label>
+
+          <button type="submit" class="button">Kirim via WhatsApp</button>
+          <p class="form-note">Anda akan diarahkan ke WhatsApp dengan pesan yang sudah terisi otomatis.</p>
+        </form>
+      </div>
     </section>
   </main>
 
   <footer>
-    <p>© 2026 ATMa — Akar Teknik Mandiri.</p>
+    <p>© 2026 ATMa — Akar Teknik Mandiri · Yogyakarta</p>
   </footer>
 
   <script src="script.js"></script>
