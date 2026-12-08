@@ -4,7 +4,7 @@
 
 // Isi dengan nomor WhatsApp ATMa, format 62 tanpa "+" dan tanpa spasi.
 // Contoh: "6281234567890"
-const WA_NUMBER = "081249636056";
+const WA_NUMBER = "6281249636056";
 
 // Klik "Pesan layanan" di kartu -> otomatis memilih layanan di formulir
 document.querySelectorAll("[data-layanan]").forEach((link) => {
