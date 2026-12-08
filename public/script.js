@@ -40,3 +40,11 @@ form.addEventListener("submit", (event) => {
   const url = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(pesan)}`;
   window.open(url, "_blank");
 });
+// Tombol WhatsApp melayang (muncul otomatis jika WA_NUMBER sudah diisi)
+const waFloat = document.getElementById("wa-float");
+
+if (WA_NUMBER && waFloat) {
+  const sapaan = "Halo ATMa, saya ingin bertanya tentang layanan.";
+  waFloat.href = `https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(sapaan)}`;
+  waFloat.hidden = false;
+}
